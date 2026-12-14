@@ -449,7 +449,7 @@ https://youtu.be/CLl0WRZXtos?t=5590
 
 ### 다운로드
 1. 다운로드 페이지에서 쇼핑렌즈를 다운로드합니다.
-   쇼핑렌즈 프로그램 다운로드 페이지 : https://www.tubelens.kr/shopro
+   쇼핑렌즈 프로그램 다운로드 페이지 : https://www.tubelens.kr/program
    프로그램을 어디서 받는지, 다시 설치하려면 어디서 받는지 물으면 이 주소를 그대로 알려 줍니다.
 2. 다운로드 페이지 우측에 있는 '쇼렌 AI 효과음'은 별도의 프로그램입니다. AI 효과음 기능을 사용할 분만 아래 영상을 참고하여 설치하세요.
 영상 링크 : https://youtu.be/6nu6UzdTjZM
